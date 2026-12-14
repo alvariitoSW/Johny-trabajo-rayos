@@ -52,4 +52,4 @@ Tareas aprobadas por el usuario (desde el cuadro de mando, 14/12/2026). Lo demá
 
 | # | Clave | Qué | Estado | Nota |
 |---|---|---|---|---|
-| 1 | B-001 | Cerrar las dudas abiertas del protocolo (informe) | en revisión | PR: PENDIENTE_PR · página https://claude.ai/artifact/7Xneea4E2ujTiX8uLFM43E · `docs/dudas-protocolo.md` |
+| 1 | B-001 | Cerrar las dudas abiertas del protocolo (informe) | en revisión | PR: https://github.com/alvariitoSW/Johny-trabajo-rayos/pull/1 · página https://claude.ai/artifact/7Xneea4E2ujTiX8uLFM43E · `docs/dudas-protocolo.md` |

@@ -93,7 +93,7 @@ Orden que propongo (de arriba abajo). Todo sale del protocolo v0 (`docs/protocol
 
 - **B-001** · aprobada el 14/12/2026 desde el cuadro de mando. Informe hecho: `docs/dudas-protocolo.md` y página
   https://claude.ai/artifact/7Xneea4E2ujTiX8uLFM43E. **Espera tu elección** (una letra en 2, 3, 4, 5, 7, 8, 9 y
-  10, con tu tutor); luego una sesión nueva lo pasa al protocolo v1. PR: PENDIENTE_PR.
+  10, con tu tutor); luego una sesión nueva lo pasa al protocolo v1. PR: https://github.com/alvariitoSW/Johny-trabajo-rayos/pull/1.
 
 ## 3. Esperando algo tuyo
 

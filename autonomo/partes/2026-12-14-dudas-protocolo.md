@@ -1,6 +1,6 @@
 # 2026-12-14 · B-001 · Cerrar las dudas abiertas del protocolo
 
-**Resultado:** en revisión (PR: PENDIENTE_PR)
+**Resultado:** en revisión (PR: https://github.com/alvariitoSW/Johny-trabajo-rayos/pull/1)
 **Vueltas:** 1 · **Jueces:** jueces.py ✓ · auditoría: no se lanzó (informe pequeño, fuentes citadas con URL) · metodólogo: no aplica (tipo `informe`)
 
 ## Qué se hizo
