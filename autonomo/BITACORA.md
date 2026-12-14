@@ -13,7 +13,7 @@ lo único que trabaja el plan socialista. Lo hecho hace más de 7 días y lo des
 
 Orden que propongo (de arriba abajo). Todo sale del protocolo v0 (`docs/protocolo/protocolo-v0.md`).
 
-### B-001 · Cerrar las dudas abiertas del protocolo · apuntado 2026-10-30
+### B-001 · Cerrar las dudas abiertas del protocolo · apuntado 2026-10-30 · **aprobada el 14/12, informe hecho** (ver §2)
 - **Lo que dijiste**: «el fin es obtener y analizar los datos descritos en el protocolo de estudio».
 - **Cómo lo entiendo**: tipo `informe`. Una página para ti y tu tutor con cada hueco del protocolo, 2-3 opciones con
   su fuente y lo que cambia cada una. No decide nada: eliges tú. Los huecos (leídos en el protocolo):
@@ -91,11 +91,14 @@ Orden que propongo (de arriba abajo). Todo sale del protocolo v0 (`docs/protocol
 
 ## 2. En marcha
 
-(nada aprobado todavía)
+- **B-001** · aprobada el 14/12/2026 desde el cuadro de mando. Informe hecho: `docs/dudas-protocolo.md` y página
+  https://claude.ai/artifact/7Xneea4E2ujTiX8uLFM43E. **Espera tu elección** (una letra en 2, 3, 4, 5, 7, 8, 9 y
+  10, con tu tutor); luego una sesión nueva lo pasa al protocolo v1. PR: https://github.com/alvariitoSW/Johny-trabajo-rayos/pull/1.
 
 ## 3. Esperando algo tuyo
 
-- **Tu visto bueno** a B-001, B-002, B-004, B-007 y lo que falta de B-003 y B-005.
+- **Tu elección en las dudas de B-001** (con tu tutor; página en §2).
+- **Tu visto bueno** a B-002, B-004, B-007 y lo que falta de B-003 y B-005.
 - **Probar la instalación en el PC del hospital** (README, «Instalación»): no se ha probado en Windows.
 - **Las 5 decisiones del Consejo del 30/10** (acta, «Lo que espera al usuario»): la ley, revisar en vez de excluir,
   erosión y ventana con tu tutor, la interfaz y el acceso desde el móvil.
@@ -126,6 +129,9 @@ Orden que propongo (de arriba abajo). Todo sale del protocolo v0 (`docs/protocol
 
 ## 6. Hecho esta semana
 
+- 2026-12-14 · **B-001, informe de dudas del protocolo**: los 10 huecos con 2-3 opciones, lo que cambia cada una y
+  su fuente abierta (pyRadiomics, Lu 2016, Mackin 2015, Haarburger 2020). Dos fuentes buscadas y no encontradas
+  (efecto del contraste; escala de necrosis): se dice. No toca el protocolo.
 - 2026-10-30 · **Modo móvil de la app** (decisión del usuario, con permiso de Informática): `lanzar_app_movil.bat`
   abre la app a la red interna (wifi interna o VPN; nunca internet), clave corta por arranque, `--permitir` y cifrado
   opcional con certificado de Informática. **Pendiente**: pedir el certificado y confirmar con el delegado de
